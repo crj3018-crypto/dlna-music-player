@@ -23,7 +23,11 @@
 
 ## 界面图
 
-（待补截图）
+![界面图 1](screenshots/screenshot-1.svg)
+
+![界面图 2](screenshots/screenshot-2.svg)
+
+![界面图 3](screenshots/screenshot-3.svg)
 
 ## 安装
 
