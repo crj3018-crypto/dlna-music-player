@@ -1,3 +1,5 @@
+**[下载 APK](DLNA-Music-Player-v2.3.apk)**
+
 # DLNA Music Player v2.3
 
 安卓 DLNA 音乐播放器，把手机里的高码率音乐原文件直推到 DLNA 渲染器播放，尽量绕开安卓系统二次解码（SRC），保原汁原味。为 HIFIMAN HE6 WiFi 等 DLNA 渲染器而做，也可用于其他支持 DLNA/UPnP AVTransport 的设备。
